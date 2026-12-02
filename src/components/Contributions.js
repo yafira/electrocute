@@ -93,6 +93,23 @@ export default function Contributions() {
             <span>maison sans IA</span> <span>et sans tech bros</span>
           </span>
         </a>
+
+        <a
+          className={styles.item}
+          href="https://everythingcomputer.era.world/exhibit#work=the-soft-computer-mini-travel-edition"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="every thing computer: the soft computer mini (travel edition)"
+        >
+          <span className={styles.thumb}>
+            <img
+              src="/assets/featured/every-thing-computer.png"
+              alt="the soft computer mini (travel edition) on a table with its poetronics zine"
+            />
+          </span>
+          <span className={styles.source}>every thing computer</span>
+          <span className={styles.caption}>the soft computer mini (travel edition)</span>
+        </a>
       </div>
 
       {open && (
