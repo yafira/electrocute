@@ -87,7 +87,9 @@ export default function About() {
           </p>
           <p>
             Recently, I started{" "}
-            <a href="https://craftcomputery.com">craftcomputery</a>, the
+            <a href="https://craftcomputery.com" className={styles.craft}>
+              craftcomputery
+            </a>, the
             lab&apos;s independent craft&#8209;tech R&amp;D for handmade computing:
             digital, physical, or something else&nbsp;entirely.
           </p>
