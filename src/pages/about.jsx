@@ -85,6 +85,12 @@ export default function About() {
             because people generously shared their work with me, and I intend to
             keep that cycle going.
           </p>
+          <p>
+            Recently, I started{" "}
+            <a href="https://craftcomputery.com">craftcomputery</a>, the
+            lab&apos;s independent craft&#8209;tech R&amp;D for handmade computing:
+            digital, physical, or something else&nbsp;entirely.
+          </p>
         </section>
 
         <section className={`${styles.card} ${styles.cream}`}>
