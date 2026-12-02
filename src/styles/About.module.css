@@ -106,6 +106,17 @@
   border-color: #c5caef;
 }
 
+/* craftcomputery gets the awning pink, like a marker swipe */
+.About a.craft {
+  background-color: #f4c6d2;
+  padding: 0 4px;
+  border-radius: 3px;
+}
+
+.About a.craft:hover {
+  border-color: #d98aa3;
+}
+
 .poetronics {
   font-family: inherit;
   font-size: inherit;
@@ -182,6 +193,11 @@
 :global(body.ecute-dark) .About a,
 :global(body.ecute-dark) .About a:visited {
   color: #f2effc;
+}
+
+:global(body.ecute-dark) .About a.craft {
+  background-color: rgba(244, 198, 210, 0.22);
+  color: #f8d3de;
 }
 
 :global(body.ecute-dark) .poetronics {
