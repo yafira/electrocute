@@ -110,7 +110,7 @@ export default function Craftcomputery() {
         <title>craftcomputery — electrocute</title>
         <meta
           name="description"
-          content="craftcomputery, the craft-tech r&d division of electrocute lab. an artisanal shop for handmade computing, now open."
+          content="craftcomputery, the independent craft-tech r&d of electrocute lab. an artisanal shop for handmade computing, now open."
         />
         <meta property="og:title" content="craftcomputery — electrocute" />
         <link
@@ -136,8 +136,8 @@ export default function Craftcomputery() {
         {/* the day the shop opened, 11/22, the way the machine counts it */}
         <p className={styles.opened}>opened 1011 / 10110 · synchronous idle</p>
         <p>
-          the craft-tech r&amp;d division of electrocute lab, and an artisanal shop
-          for handmade computing.
+          the independent craft-tech r&amp;d of electrocute lab, and an artisanal
+          shop for handmade computing.
         </p>
         <p>
           for now the shelves hold digital files. handmade physical pieces are
