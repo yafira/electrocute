@@ -314,17 +314,6 @@ export const resources = [
     hoverBg: "#edfdda",
     hoverBorder: "#d8f0ba",
   },
-  {
-    slug: "knotwork",
-    menu: "toolkit",
-    title: "knotwork",
-    href: "https://knot-work.vercel.app",
-    icon: "/assets/knotwork-icon.svg",
-    blurb: "a network graph of how my are.na channels connect.",
-    tint: "#f7ecfb",
-    hoverBg: "#f1e0f8",
-    hoverBorder: "#e6c9f0",
-  },
 ];
 
 export const photoItems = [
