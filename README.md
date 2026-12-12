@@ -23,7 +23,7 @@ electrocute is where i document my creative endeavors, experiments, craft, and c
 
 tools i've built, all hosted under this domain:
 
-- **[fluoro](https://electrocutelab.com/fluoro/)** · riso-fy images and web pages
+- **[fluoro](https://www.fluoro.ink)** · riso-fy images and web pages
 - **[punch card studio](https://electrocutelab.com/punchcard/)** · knitting machine and hollerith punch card patterns
 - **[pixel picnic](https://electrocutelab.com/pixel-picnic/)** · browser-based dithering
 - **[alt loom](https://electrocutelab.com/altloom/)** · alt-text accessibility audit

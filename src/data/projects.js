@@ -200,7 +200,7 @@ export const resources = [
     slug: "fluoro",
     menu: "toolkit",
     title: "fluoro",
-    href: "/fluoro",
+    href: "https://www.fluoro.ink",
     icon: "/assets/fluoro-icon.svg",
     blurb:
       "riso-fy (almost) anything. a tool and npm library for risograph-style images and web pages.",

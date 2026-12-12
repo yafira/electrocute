@@ -21,8 +21,6 @@ module.exports = {
 			{ source: '/tiny-instruments/:path*', destination: 'https://tiny-instruments.vercel.app/:path*' },
 			{ source: '/synthwave-chimes', destination: 'https://tiny-instruments.vercel.app/chimes' },
 			{ source: '/synthwave-chimes/:path*', destination: 'https://tiny-instruments.vercel.app/chimes/:path*' },
-			{ source: '/fluoro', destination: 'https://fluoro-riso.vercel.app' },
-			{ source: '/fluoro/:path*', destination: 'https://fluoro-riso.vercel.app/:path*' },
 			{ source: '/punchcard', destination: 'https://punchcard-studio.vercel.app/punchcard' },
 			{ source: '/punchcard/:path*', destination: 'https://punchcard-studio.vercel.app/punchcard/:path*' },
 			{ source: '/altloom', destination: 'https://alt-loom.vercel.app' },
@@ -33,6 +31,12 @@ module.exports = {
 			{ source: '/pixel-picnic/:path*', destination: 'https://pixel-picnic.vercel.app/pixel-picnic/:path*' },
 			{ source: '/soft-queue', destination: 'https://soft-queue-app.vercel.app' },
 			{ source: '/soft-queue/:path*', destination: 'https://soft-queue-app.vercel.app/:path*' },
+		]
+	},
+	async redirects() {
+		return [
+			{ source: '/fluoro', destination: 'https://www.fluoro.ink', permanent: true },
+			{ source: '/fluoro/:path*', destination: 'https://www.fluoro.ink/:path*', permanent: true },
 		]
 	},
 	webpack: (
