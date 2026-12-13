@@ -12,7 +12,7 @@ const mainLinks = [
   { title: "about", href: "/about" },
   { title: "blog", href: "https://blog.electrocute.io/" },
   { title: "contact", href: "/contact" },
-  { title: "shop", href: "/craftcomputery" },
+  { title: "shop", href: "https://www.craftcomputery.com" },
 ];
 
 const wordMenus = [

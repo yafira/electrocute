@@ -200,7 +200,7 @@ export default function SoftCircuit({ on, ready, onToggle }) {
         <Link href="/about">about</Link>
         <a href="https://blog.electrocute.io/">blog</a>
         <Link href="/contact">contact</Link>
-        <Link href="/craftcomputery">shop</Link>
+        <a href="https://www.craftcomputery.com">shop</a>
       </nav>
 
       <span className={`${styles.thread} ${on ? styles.flowing : ""}`} />
