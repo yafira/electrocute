@@ -17,12 +17,12 @@ export default function About() {
         <title>about — electrocute</title>
         <meta
           name="description"
-          content="yafira is a design engineer and creative technologist building soft machines at electrocute lab in nyc."
+          content="yafira is a computer scientist, creative technologist, and artist building soft machines at electrocute lab in nyc."
         />
         <meta property="og:title" content="about — electrocute" />
         <meta
           property="og:description"
-          content="design engineer and creative technologist building soft machines in nyc."
+          content="computer scientist, creative technologist, and artist building soft machines in nyc."
         />
       </Head>
 
@@ -35,8 +35,8 @@ export default function About() {
             <img src="/flower.png" alt="" className={styles.flower} />
           </h1>
           <p>
-            I&apos;m a design engineer and creative technologist in New York
-            City. I recently graduated from NYU&apos;s Interactive
+            I&apos;m a computer scientist, creative technologist, and artist in
+            New York City. I recently graduated from NYU&apos;s Interactive
             Telecommunications Program (ITP) with my master&apos;s degree, and I
             hold a B.S. in computer science from CUNY. I work across physical
             computing, embedded systems, e-textiles, and generative text —

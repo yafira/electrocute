@@ -2,7 +2,7 @@
 
 ### a digital space at the intersection of art, design and engineering
 
-hi, i'm yafira. i'm a design engineer and creative technologist, and this is the home of my independent practice, [electrocute lab](https://www.instagram.com/electrocutelab/). i build soft circuits, web tools, and what i like to call poetronics: electronics with the sensibility of a poem, made to slow you down.
+hi, i'm yafira. i'm a computer scientist, creative technologist, and artist, and this is the home of my independent practice, [electrocute lab](https://www.instagram.com/electrocutelab/). i build soft circuits, web tools, and what i like to call poetronics: electronics with the sensibility of a poem, made to slow you down.
 
 electrocute is where i document my creative endeavors, experiments, craft, and cool findings. it's a place to show a bit of me, and hopefully spark some inspiration, growth, and all around magic ϟ
 
