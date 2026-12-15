@@ -257,7 +257,7 @@ export default function SoftInterfaces() {
         <footer className={styles.footer}>
           <p>
             stitched together by{" "}
-            <a href="https://electrocute.io">electrocute lab</a> {"\u2661"}
+            <a href="https://www.electrocutelab.com">electrocute lab</a> {"\u2661"}
           </p>
           <p className={styles.colophon}>
             using the typeface{" "}

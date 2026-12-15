@@ -299,8 +299,8 @@ export default function ComputerArt() {
 
       <main className={styles.page}>
         <header className={styles.header}>
-          <a className={styles.eyebrow} href="https://electrocute.io">
-            {"\u2190"} electrocute.io
+          <a className={styles.eyebrow} href="https://www.electrocutelab.com">
+            {"\u2190"} electrocutelab.com
           </a>
           <h1 className={styles.title1}>computer art</h1>
           <p className={styles.tagline}>{TAGLINE}</p>
@@ -320,7 +320,7 @@ export default function ComputerArt() {
         </div>
 
         <footer className={styles.footer}>
-          <a href="https://electrocute.io">electrocute lab</a>
+          <a href="https://www.electrocutelab.com">electrocute lab</a>
         </footer>
       </main>
 

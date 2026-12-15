@@ -97,7 +97,7 @@ upstash console.
 
 ## find me elsewhere
 
-- website: [electrocute.io](https://electrocute.io)
+- website: [electrocutelab.com](https://www.electrocutelab.com)
 - instagram: [@electrocutelab](https://instagram.com/electrocutelab)
 
 ---

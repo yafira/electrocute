@@ -179,7 +179,7 @@ export default function TextPiece({ slug }) {
         </nav>
 
         <footer className={styles.footer}>
-          <a href="https://electrocute.io">electrocute lab</a>
+          <a href="https://www.electrocutelab.com">electrocute lab</a>
         </footer>
       </main>
     </>
