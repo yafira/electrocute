@@ -39,8 +39,8 @@ export default function About() {
             New York City. I recently graduated from NYU&apos;s Interactive
             Telecommunications Program (ITP) with my master&apos;s degree, and I
             hold a B.S. in computer science from CUNY. My work spans soft electronics, tiny computers,
-            alternative interfaces, and poetic computation — experimental work
-            where hardware, software, and material form meet.
+            alternative interfaces, and poetic computation, treating computing as
+            craft across hardware, software, and material.
           </p>
           <p>
             I&apos;m happiest somewhere between a soldering iron and a blinking
