@@ -38,10 +38,9 @@ export default function About() {
             I&apos;m a computer scientist, creative technologist, and artist in
             New York City. I recently graduated from NYU&apos;s Interactive
             Telecommunications Program (ITP) with my master&apos;s degree, and I
-            hold a B.S. in computer science from CUNY. I work across physical
-            computing, embedded systems, e-textiles, and generative text —
-            experimental interfaces where hardware, software, and material form
-            meet.
+            hold a B.S. in computer science from CUNY. My work spans soft electronics, tiny computers,
+            alternative interfaces, and poetic computation — experimental work
+            where hardware, software, and material form meet.
           </p>
           <p>
             I&apos;m happiest somewhere between a soldering iron and a blinking
@@ -58,8 +57,8 @@ export default function About() {
             >
               poetronics
             </button>
-            : electronics with the sensibility of a poem, made to slow you
-            down. A poem can&apos;t be skimmed, and I don&apos;t think every
+            : electronics that use time and language as constraints, the way a
+            poem uses form. A poem can&apos;t be skimmed, and I don&apos;t think every
             machine should be either. I&apos;ve always had a heightened sense
             for detail, materials, texture and how things feel in your hands. I
             believe machines can be tender.
@@ -69,7 +68,7 @@ export default function About() {
         <section className={`${styles.card} ${styles.lavender}`}>
           <h2>the lab</h2>
           <p>
-            Electrocute Lab is my independent practice and the home of this site
+            electrocute lab is my independent practice and the home of this site
             — and the name is a little spell. IRL I&apos;m quiet, calm,
             sometimes shy. Electrocute is everything glowing underneath: the
             brighter frequency I broadcast on, the static finally finding its
